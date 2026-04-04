@@ -7,9 +7,11 @@ using namespace std;
 
 #define pb push_back
 #define endl "\n"
+#define ffor(i, a, b) for(int i = a; i <= (b); ++i)
+#define rfor(i, a, b) for(int i = a; i >= (b); --i)
+#define frep(i, a, b) for(int i = a; i < (b); ++i)
+#define rrep(i, a, b) for(int i = a; i > (b); --i)
 #define all(x) (x).begin(),(x).end()
-#define lb lower_bound
-#define ub upper_bound
 #define fi first
 #define se second
 
@@ -34,7 +36,8 @@ const long long LLINF = 1e18+3;
 int n;
 
 void solve(){
-
+    cin >> n;
+    
 }
 
 /*Driver Code*/
