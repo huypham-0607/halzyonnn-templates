@@ -1,4 +1,4 @@
-# Halzyonnn_Templates
+# halzyonnn-templates
 
 A personal library of C++ templates and algorithm snippets for competitive programming, collected under [`Snippets/`](Snippets/). Most files are header-only (`#include` them directly into a solution) and assume a typical competitive-programming environment (`bits/stdc++.h`, 0-indexed arrays sized to a global `N`, etc.).
 
