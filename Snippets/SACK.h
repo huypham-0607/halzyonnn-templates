@@ -20,7 +20,7 @@ void addSack(int u, int p, int val, int heavy) {
 void sack(int u, int p, int keep){
     int heavy = 0;
     for (auto v:adj[u]) {
-        if (sz[v] > sz[heavy]) heavy = v;
+        if (v != p && sz[v] > sz[heavy]) heavy = v;
     }
 
     for (auto v:adj[u]) {
@@ -34,5 +34,5 @@ void sack(int u, int p, int keep){
 
     //Query here
 
-    if (!keep) addSack(u,p,-1,heavy);
+    if (!keep) addSack(u,p,-1,0);
 }
